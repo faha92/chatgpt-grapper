@@ -1,0 +1,16 @@
+body { padding: 24px 16px 40px; font-size: 14px; }
+main { max-width: 600px; margin: 0 auto; }
+header { gap: 10px; margin-bottom: 4px; }
+h1 { font-size: 20px; }
+h2 { margin-bottom: 8px; }
+.intro { color: var(--muted); margin: 0 0 12px; }
+.card { padding: 14px 16px; margin: 12px 0; }
+.option { display: flex; gap: 10px; align-items: flex-start; margin: 10px 0; cursor: pointer; }
+.option input { margin-top: 3px; flex: none; }
+.option span { display: flex; flex-direction: column; gap: 2px; }
+.option small { color: var(--muted); font-size: 12px; line-height: 1.45; }
+.field { display: block; color: var(--muted); font-size: 12px; }
+.field input { margin-top: 6px; max-width: 280px; font-size: 14px; }
+.saved { margin-left: auto; color: var(--ok); font-size: 12px; font-weight: 600; }
+.hint { font-size: 12px; }
+.hint.warn { color: var(--error); }

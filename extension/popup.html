@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ChatGPT Grabber</title>
+  <link rel="stylesheet" href="ui.css">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon32.png" alt="" width="20" height="20">
+    <h1>ChatGPT Grabber</h1>
+  </header>
+
+  <p id="status" class="status">Looking for ChatGPT…</p>
+  <button id="btn-open" class="primary wide" hidden>Open chatgpt.com</button>
+
+  <section class="card" id="choices">
+    <div class="setting">
+      <span class="label">Include</span>
+      <div class="chips">
+        <label class="chip"><input id="opt-includeUser" type="checkbox"> My messages</label>
+        <label class="chip"><input id="opt-includeAssistant" type="checkbox"> ChatGPT's replies</label>
+      </div>
+    </div>
+    <div class="setting">
+      <span class="label">Format</span>
+      <div class="segmented" role="radiogroup" aria-label="Format">
+        <label><input type="radio" name="format" value="md"><span>Markdown</span></label>
+        <label><input type="radio" name="format" value="html"><span>HTML</span></label>
+        <label><input type="radio" name="format" value="pdf"><span>PDF</span></label>
+      </div>
+    </div>
+    <p id="format-hint" class="hint"></p>
+  </section>
+
+  <section id="current" class="card" hidden>
+    <h2>This conversation</h2>
+    <p id="current-title" class="title"></p>
+    <div class="row">
+      <button id="btn-export-current" class="primary">Export</button>
+      <button id="btn-copy" title="Copy the text as Markdown, ready to paste into Claude">Copy as Markdown</button>
+    </div>
+  </section>
+
+  <section id="many" class="card" hidden>
+    <h2>Several conversations</h2>
+    <input id="filter" type="search" placeholder="Filter by title" autocomplete="off">
+    <div class="row small">
+      <button id="btn-all" class="link">Select all shown</button>
+      <button id="btn-none" class="link">Clear</button>
+      <span id="count" class="muted"></span>
+    </div>
+    <ul id="list" class="list"></ul>
+    <button id="btn-more" class="link" hidden>Load more</button>
+    <button id="btn-export" class="primary wide" disabled>Export selected</button>
+  </section>
+
+  <div id="progress" class="progress" hidden>
+    <p class="progress-text"></p>
+    <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" hidden><span></span></div>
+  </div>
+
+  <p class="hint footer">
+    <span id="shortcut">Alt+Shift+E exports the open conversation.</span>
+    <button id="btn-shortcut" class="link">Change</button>
+    <span aria-hidden="true">·</span>
+    <button id="btn-options" class="link">More options</button>
+  </p>
+
+  <script src="lib/constants.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

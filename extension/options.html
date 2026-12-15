@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ChatGPT Grabber options</title>
+  <link rel="stylesheet" href="ui.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icons/icon48.png" alt="" width="28" height="28">
+      <h1>ChatGPT Grabber</h1>
+      <span id="saved" class="saved" hidden>Saved</span>
+    </header>
+    <p class="intro">These settings are used by the popup and by the keyboard shortcut. Changes are saved at once.</p>
+
+    <section class="card">
+      <h2>Whose messages</h2>
+      <label class="option"><input id="opt-includeUser" type="checkbox">
+        <span><strong>My messages</strong><small>What you wrote to ChatGPT, with the images and files you attached.</small></span></label>
+      <label class="option"><input id="opt-includeAssistant" type="checkbox">
+        <span><strong>ChatGPT's replies</strong><small>The answers, generated images and canvas documents.</small></span></label>
+      <p id="speaker-note" class="hint">With both, you get the whole chat. With one, only that side.</p>
+    </section>
+
+    <section class="card">
+      <h2>Format</h2>
+      <label class="option"><input type="radio" name="format" value="md">
+        <span><strong>Markdown</strong><small>A folder with conversation.md, images/, canvas/ and attachments/, as a ZIP. Made to drop into a repo or a Claude project, so everyone works from the same context.</small></span></label>
+      <label class="option"><input type="radio" name="format" value="html">
+        <span><strong>HTML</strong><small>One file with the images inside, for reading and sharing. HTML canvases get a live preview.</small></span></label>
+      <label class="option"><input type="radio" name="format" value="pdf">
+        <span><strong>PDF</strong><small>Opens a print view; choose "Save as PDF" in Chrome's print dialog.</small></span></label>
+    </section>
+
+    <section class="card">
+      <h2>Markdown exports</h2>
+      <label class="option"><input id="opt-includeAttachments" type="checkbox">
+        <span><strong>Download attached files</strong><small>PDFs and documents attached to messages go in attachments/. Files over 50 MB are skipped.</small></span></label>
+      <label class="option"><input id="opt-inlineCanvas" type="checkbox">
+        <span><strong>Write canvas documents into conversation.md</strong><small>The final version of each canvas at the end of the Markdown, so one file holds everything. They are always in canvas/ too.</small></span></label>
+      <label class="option"><input id="opt-includeHtml" type="checkbox">
+        <span><strong>Add conversation.html</strong><small>A copy for reading in a browser, next to the Markdown.</small></span></label>
+    </section>
+
+    <section class="card">
+      <h2>More detail</h2>
+      <label class="option"><input id="opt-includeThoughts" type="checkbox">
+        <span><strong>Reasoning summaries</strong><small>The "thinking" summaries some models show.</small></span></label>
+      <label class="option"><input id="opt-includeToolCalls" type="checkbox">
+        <span><strong>Tool calls and their output</strong><small>Code ChatGPT ran, searches and similar steps.</small></span></label>
+    </section>
+
+    <section class="card">
+      <h2>Your name</h2>
+      <label class="field">Shown above your messages
+        <input id="opt-userLabel" type="text" maxlength="40" placeholder="User">
+      </label>
+    </section>
+
+    <p class="hint">Keyboard shortcut: <span id="shortcut">Alt+Shift+E</span>. <button id="btn-shortcut" class="link">Change it</button></p>
+  </main>
+
+  <script src="lib/constants.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

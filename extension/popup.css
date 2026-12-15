@@ -1,0 +1,50 @@
+body { width: 400px; padding: 12px; }
+
+.status { color: var(--muted); margin: 4px 0; }
+.status:empty { display: none; }
+.title { font-weight: 600; margin: 0 0 8px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.row.small { margin: 6px 0; }
+.muted { color: var(--muted); margin-left: auto; font-size: 12px; }
+
+#filter { margin-top: 2px; }
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 210px;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--bg);
+}
+.list .group {
+  position: sticky;
+  top: 0;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--muted);
+  padding: 6px 8px 3px;
+  background: var(--bg);
+}
+.list .item label { display: flex; gap: 8px; align-items: center; padding: 5px 8px; cursor: pointer; }
+.list .item:hover { background: var(--card); }
+.list .item.current .name { font-weight: 600; }
+.list .name { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.list .date { color: var(--muted); font-size: 11px; flex: none; }
+.list .empty { padding: 10px; color: var(--muted); }
+
+.progress { margin: 8px 0; padding: 8px 10px; border-radius: 8px; background: var(--card); border: 1px solid var(--line); }
+.progress-text { margin: 0; white-space: pre-wrap; }
+.bar { height: 6px; margin-top: 8px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.bar[hidden] { display: none; }
+.bar > span { display: block; height: 100%; width: 0; background: var(--accent); border-radius: 3px; transition: width .25s ease; }
+.bar.indeterminate > span { width: 35%; animation: slide 1.1s ease-in-out infinite; }
+@keyframes slide { from { transform: translateX(-100%); } to { transform: translateX(300%); } }
+.progress.error { color: var(--error); }
+.progress.done { color: var(--ok); }
+
+.footer { display: flex; flex-wrap: wrap; align-items: center; gap: 2px; }

@@ -1,0 +1,496 @@
+{
+  "title": "Landing page mockup",
+  "create_time": 1765364400.5,
+  "update_time": 1765368000.25,
+  "conversation_id": "6939a0b2-1111-2222-3333-444455556666",
+  "default_model_slug": "gpt-5",
+  "current_node": "a8",
+  "mapping": {
+    "root": {
+      "id": "root",
+      "message": null,
+      "parent": null,
+      "children": [
+        "sys"
+      ]
+    },
+    "sys": {
+      "id": "sys",
+      "parent": "root",
+      "children": [
+        "ctx"
+      ],
+      "message": {
+        "id": "sys",
+        "author": {
+          "role": "system"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            ""
+          ]
+        },
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        }
+      }
+    },
+    "ctx": {
+      "id": "ctx",
+      "parent": "sys",
+      "children": [
+        "u1"
+      ],
+      "message": {
+        "id": "ctx",
+        "author": {
+          "role": "user"
+        },
+        "content": {
+          "content_type": "user_editable_context",
+          "user_profile": "SECRET PROFILE",
+          "user_instructions": "SECRET INSTRUCTIONS"
+        },
+        "metadata": {
+          "is_visually_hidden_from_conversation": true
+        }
+      }
+    },
+    "u1": {
+      "id": "u1",
+      "parent": "ctx",
+      "children": [
+        "a1"
+      ],
+      "message": {
+        "id": "u1",
+        "author": {
+          "role": "user"
+        },
+        "create_time": 1765364401,
+        "content": {
+          "content_type": "multimodal_text",
+          "parts": [
+            {
+              "content_type": "image_asset_pointer",
+              "asset_pointer": "file-service://file-SHOT123",
+              "width": 1440,
+              "height": 900
+            },
+            "Here is a screenshot of our current page. Can you plan a new landing page?"
+          ]
+        },
+        "metadata": {
+          "attachments": [
+            {
+              "id": "file-SHOT123",
+              "name": "shot.png",
+              "mime_type": "image/png",
+              "size": 204800
+            },
+            {
+              "id": "file-BRIEF9",
+              "name": "Brief v2.pdf",
+              "mime_type": "application/pdf",
+              "size": 1048576
+            }
+          ]
+        }
+      }
+    },
+    "a1": {
+      "id": "a1",
+      "parent": "u1",
+      "children": [
+        "u2"
+      ],
+      "message": {
+        "id": "a1",
+        "author": {
+          "role": "assistant"
+        },
+        "recipient": "all",
+        "create_time": 1765364410,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "# Plan\n\nDubbing studios in \ue200entity\ue202[\"city\",\"Copenhagen\",\"capital of Denmark\"]\ue201 want speed\ue200cite\ue202turn0search3\ue201. Old style \u301011\u2020source\u3011 marker. Chinese \u3010\u6807\u9898\u3011 stays.\n\n## Sections\n\n1. Hero\n2. Pricing\n\n```python\n# not a heading\nprint('hi')\n```"
+          ]
+        },
+        "metadata": {
+          "model_slug": "gpt-5",
+          "content_references": [
+            {
+              "matched_text": "\ue200cite\ue202turn0search3\ue201",
+              "alt": " ([example.com](https://example.com/dubbing))",
+              "type": "grouped_webpages"
+            },
+            {
+              "matched_text": " ",
+              "alt": "SHOULD-NOT-REPLACE-SPACES",
+              "type": "sources_footnote"
+            }
+          ]
+        }
+      }
+    },
+    "u2": {
+      "id": "u2",
+      "parent": "a1",
+      "children": [
+        "a2"
+      ],
+      "message": {
+        "id": "u2",
+        "author": {
+          "role": "user"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Make a hero image."
+          ]
+        },
+        "metadata": {}
+      }
+    },
+    "a2": {
+      "id": "a2",
+      "parent": "u2",
+      "children": [
+        "t2"
+      ],
+      "message": {
+        "id": "a2",
+        "author": {
+          "role": "assistant"
+        },
+        "recipient": "t2uay3k.sj1i4kz",
+        "content": {
+          "content_type": "code",
+          "language": "json",
+          "text": "{\"prompt\":\"A clean hero section for a dubbing studio, warm light\",\"size\":\"1536x1024\"}"
+        },
+        "metadata": {}
+      }
+    },
+    "t2": {
+      "id": "t2",
+      "parent": "a2",
+      "children": [
+        "a3"
+      ],
+      "message": {
+        "id": "t2",
+        "author": {
+          "role": "tool",
+          "name": "t2uay3k.sj1i4kz"
+        },
+        "content": {
+          "content_type": "multimodal_text",
+          "parts": [
+            {
+              "content_type": "image_asset_pointer",
+              "asset_pointer": "sediment://file_00000000HERO",
+              "width": 1536,
+              "height": 1024,
+              "metadata": {
+                "generation": {
+                  "gen_id": "x"
+                }
+              }
+            }
+          ]
+        },
+        "metadata": {}
+      }
+    },
+    "a3": {
+      "id": "a3",
+      "parent": "t2",
+      "children": [
+        "u3"
+      ],
+      "message": {
+        "id": "a3",
+        "author": {
+          "role": "assistant"
+        },
+        "recipient": "all",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Here is the hero image."
+          ]
+        },
+        "metadata": {}
+      }
+    },
+    "u3": {
+      "id": "u3",
+      "parent": "a3",
+      "children": [
+        "a4",
+        "alt1"
+      ],
+      "message": {
+        "id": "u3",
+        "author": {
+          "role": "user"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Put the page in a canvas as HTML."
+          ]
+        },
+        "metadata": {}
+      }
+    },
+    "alt1": {
+      "id": "alt1",
+      "parent": "u3",
+      "children": [],
+      "message": {
+        "id": "alt1",
+        "author": {
+          "role": "assistant"
+        },
+        "recipient": "all",
+        "create_time": 1765364999,
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "SHOULD NOT APPEAR: an older branch"
+          ]
+        },
+        "metadata": {}
+      }
+    },
+    "a4": {
+      "id": "a4",
+      "parent": "u3",
+      "children": [
+        "t4"
+      ],
+      "message": {
+        "id": "a4",
+        "author": {
+          "role": "assistant"
+        },
+        "recipient": "canmore.create_textdoc",
+        "content": {
+          "content_type": "code",
+          "language": "json",
+          "text": "{\"name\":\"Hero mockup\",\"type\":\"code/html\",\"content\":\"<!DOCTYPE html>\\n<h1>Hello</h1>\\n<p>Price: $49</p>\"}"
+        },
+        "metadata": {}
+      }
+    },
+    "t4": {
+      "id": "t4",
+      "parent": "a4",
+      "children": [
+        "a5"
+      ],
+      "message": {
+        "id": "t4",
+        "author": {
+          "role": "tool",
+          "name": "canmore.create_textdoc"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Successfully created text document 'Hero mockup'"
+          ]
+        },
+        "metadata": {
+          "canvas": {
+            "textdoc_id": "doc-1",
+            "textdoc_type": "code/html",
+            "version": 1,
+            "title": "Hero mockup"
+          }
+        }
+      }
+    },
+    "a5": {
+      "id": "a5",
+      "parent": "t4",
+      "children": [
+        "t5"
+      ],
+      "message": {
+        "id": "a5",
+        "author": {
+          "role": "assistant"
+        },
+        "recipient": "canmore.update_textdoc",
+        "content": {
+          "content_type": "code",
+          "language": "json",
+          "text": "{\"updates\":[{\"pattern\":\"Hello\",\"multiple\":false,\"replacement\":\"Hej $name\"}]}"
+        },
+        "metadata": {}
+      }
+    },
+    "t5": {
+      "id": "t5",
+      "parent": "a5",
+      "children": [
+        "a6"
+      ],
+      "message": {
+        "id": "t5",
+        "author": {
+          "role": "tool",
+          "name": "canmore.update_textdoc"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Successfully updated text document"
+          ]
+        },
+        "metadata": {
+          "canvas": {
+            "textdoc_id": "doc-1",
+            "version": 2
+          }
+        }
+      }
+    },
+    "a6": {
+      "id": "a6",
+      "parent": "t5",
+      "children": [
+        "th"
+      ],
+      "message": {
+        "id": "a6",
+        "author": {
+          "role": "assistant"
+        },
+        "recipient": "all",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "The canvas now greets in Danish."
+          ]
+        },
+        "metadata": {}
+      }
+    },
+    "th": {
+      "id": "th",
+      "parent": "a6",
+      "children": [
+        "u4"
+      ],
+      "message": {
+        "id": "th",
+        "author": {
+          "role": "assistant"
+        },
+        "recipient": "all",
+        "content": {
+          "content_type": "thoughts",
+          "thoughts": [
+            {
+              "summary": "Checking tone",
+              "content": "THOUGHT TEXT"
+            }
+          ]
+        },
+        "metadata": {}
+      }
+    },
+    "u4": {
+      "id": "u4",
+      "parent": "th",
+      "children": [
+        "a7"
+      ],
+      "message": {
+        "id": "u4",
+        "author": {
+          "role": "user"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Rewrite the whole canvas."
+          ]
+        },
+        "metadata": {}
+      }
+    },
+    "a7": {
+      "id": "a7",
+      "parent": "u4",
+      "children": [
+        "t7"
+      ],
+      "message": {
+        "id": "a7",
+        "author": {
+          "role": "assistant"
+        },
+        "recipient": "canmore.update_textdoc",
+        "content": {
+          "content_type": "code",
+          "language": "json",
+          "text": "{\"updates\":[{\"pattern\":\".*\",\"multiple\":true,\"replacement\":\"<!DOCTYPE html>\\n<h1>Hej $name</h1>\\n<p>Pris: 49 kr.</p>\"}]}"
+        },
+        "metadata": {}
+      }
+    },
+    "t7": {
+      "id": "t7",
+      "parent": "a7",
+      "children": [
+        "a8"
+      ],
+      "message": {
+        "id": "t7",
+        "author": {
+          "role": "tool",
+          "name": "canmore.update_textdoc"
+        },
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "ok"
+          ]
+        },
+        "metadata": {
+          "canvas": {
+            "textdoc_id": "doc-1",
+            "version": 3
+          }
+        }
+      }
+    },
+    "a8": {
+      "id": "a8",
+      "parent": "t7",
+      "children": [],
+      "message": {
+        "id": "a8",
+        "author": {
+          "role": "assistant"
+        },
+        "recipient": "all",
+        "content": {
+          "content_type": "text",
+          "parts": [
+            "Done.\n\n| Plan | Price |\n|---|---:|\n| Basic | 49<br>per month |"
+          ]
+        },
+        "metadata": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+ "conversation_id": "5e5e5e5e-1111-2222-3333-444455556666",
+ "title": "Forslag til e-trommes\u00e6t",
+ "create_time": 1765300000.0,
+ "update_time": 1765310000.0,
+ "default_model_slug": "gpt-6",
+ "current_node": "n9",
+ "mapping": {
+  "root": {
+   "id": "root",
+   "parent": null,
+   "children": [
+    "n1"
+   ],
+   "message": null
+  },
+  "n1": {
+   "id": "n1",
+   "parent": "root",
+   "children": [
+    "n2"
+   ],
+   "message": {
+    "author": {
+     "role": "system"
+    },
+    "content": {
+     "content_type": "text",
+     "parts": [
+      ""
+     ]
+    },
+    "metadata": {
+     "is_visually_hidden_from_conversation": true
+    },
+    "id": "n1"
+   }
+  },
+  "n2": {
+   "id": "n2",
+   "parent": "n1",
+   "children": [
+    "n3"
+   ],
+   "message": {
+    "author": {
+     "role": "user"
+    },
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "Hvilket e-trommes\u00e6t skal jeg v\u00e6lge?"
+     ]
+    },
+    "metadata": {},
+    "id": "n2"
+   }
+  },
+  "n3": {
+   "id": "n3",
+   "parent": "n2",
+   "children": [
+    "n4"
+   ],
+   "message": {
+    "author": {
+     "role": "assistant"
+    },
+    "recipient": "all",
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "<row><AsyncImage ref=\"turn1product0\"/><box><title><Entity ref=\"turn1product0\" value={turn1product0.title}/></title>{turn1product0.merchant}</box></row>"
+     ]
+    },
+    "metadata": {
+     "model_slug": "gpt-6",
+     "content_references": [
+      {
+       "type": "hidden",
+       "matched_text": "\ue200cite\ue202turn1search0\ue202turn1search9\ue201",
+       "alt": ""
+      }
+     ],
+     "model_dil_v2": {
+      "code": "export default () => null",
+      "constants": {},
+      "fallbackMarkdownVersion": 1,
+      "requiredComponents": [
+       "AsyncImage",
+       "AsyncImageGroup",
+       "Entity"
+      ],
+      "fallbackMarkdown": "## 1\\. Mit f\u00f8rstevalg\n\nI er et lydl\u00f8st band\\: \ue200entity\ue202[\"turn1product0\",\"Millenium MPS-1000 E-Drum Set\"]\ue201 er stille nok. \ue200url\ue202Se hos Thomann\ue202https://chatgpt.com/?hints=search&q=Millenium+MPS-1000\ue201 \ue200cite\ue202turn1search0\ue202turn1search9\ue201\n\n\ue200image_group\ue202{\"entity_refs\":[\"turn1product0\"],\"num_per_query\":1,\"layout\":\"carousel\"}\ue201\n\nMere tekst om \ue200entity\ue202[\"brand\",\"Jobeky\",{\"x\":1}]\ue201.",
+      "appData": {
+       "opGenui": {
+        "componentResults": {
+         "c1": {
+          "status": "done",
+          "componentName": "AsyncImageGroup",
+          "state": {
+           "images": [
+            {
+             "url": "https://shop.example/drum",
+             "content_url": "https://images.openai.com/static-rsc-4/FULL1?purpose=fullsize",
+             "thumbnail_url": "https://images.openai.com/static-rsc-4/THUMB1",
+             "title": "Millenium MPS-1000",
+             "image_search_query": "millenium mps-1000",
+             "default_on_click_action": {
+              "payload": {
+               "extraParams": {
+                "productRef": "turn1product0"
+               }
+              }
+             }
+            }
+           ]
+          }
+         },
+         "c2": {
+          "status": "done",
+          "componentName": "AsyncImage",
+          "state": {
+           "images": [
+            {
+             "url": "https://other.example/kit",
+             "content_url": "https://images.openai.com/static-rsc-4/FULL2",
+             "thumbnail_url": "https://images.openai.com/static-rsc-4/THUMB2",
+             "title": "Alesis Nitro Max"
+            }
+           ]
+          }
+         },
+         "c3": {
+          "status": "done",
+          "componentName": "Cite",
+          "state": {
+           "refid": "turn1search0",
+           "url": "https://www.thomann.de/mps1000",
+           "source_label": "Thomann",
+           "title": "MPS-1000"
+          }
+         },
+         "c4": {
+          "status": "done",
+          "componentName": "Link",
+          "state": {
+           "url": "https://rdr2.example/article",
+           "title": "Descubre tras 1.155 horas",
+           "image_url": "https://images.openai.com/static-rsc-4/CARD3"
+          }
+         }
+        },
+        "interactionSurface": {},
+        "modelDataBindingSafeUrls": [],
+        "modelDataBindings": {
+         "turn1product0": {
+          "title": "Millenium MPS-1000 E-Drum Set",
+          "merchant": "Thomann",
+          "displayed_price": "3.999 kr",
+          "product_page": {
+           "uri": "https://www.thomann.de/mps1000"
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    "id": "n3"
+   }
+  },
+  "n4": {
+   "id": "n4",
+   "parent": "n3",
+   "children": [
+    "n5"
+   ],
+   "message": {
+    "author": {
+     "role": "user"
+    },
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "Vis billeder af Zelda TP"
+     ]
+    },
+    "metadata": {},
+    "id": "n4"
+   }
+  },
+  "n5": {
+   "id": "n5",
+   "parent": "n4",
+   "children": [
+    "n6"
+   ],
+   "message": {
+    "author": {
+     "role": "assistant"
+    },
+    "recipient": "all",
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "Her er et par billeder:\n\n\ue200image_group\ue202{\"query\":[\"zelda twilight princess\"]}\ue201\n\nGod forn\u00f8jelse."
+     ]
+    },
+    "metadata": {
+     "content_references": [
+      {
+       "type": "image_v2",
+       "matched_text": "\ue200image_group\ue202{\"query\":[\"zelda twilight princess\"]}\ue201",
+       "alt": "",
+       "images": [
+        {
+         "url": "https://zelda.example/tp",
+         "content_url": "https://images.openai.com/static-rsc-4/Z1FULL",
+         "thumbnail_url": "https://images.openai.com/static-rsc-4/Z1T",
+         "title": "Zelda TP"
+        }
+       ]
+      }
+     ]
+    },
+    "id": "n5"
+   }
+  },
+  "n6": {
+   "id": "n6",
+   "parent": "n5",
+   "children": [
+    "n7"
+   ],
+   "message": {
+    "author": {
+     "role": "user"
+    },
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "Lav en graf over timerne."
+     ]
+    },
+    "metadata": {},
+    "id": "n6"
+   }
+  },
+  "n7": {
+   "id": "n7",
+   "parent": "n6",
+   "children": [
+    "n8"
+   ],
+   "message": {
+    "author": {
+     "role": "assistant"
+    },
+    "recipient": "python",
+    "content": {
+     "content_type": "code",
+     "language": "unknown",
+     "text": "import matplotlib.pyplot as plt\nplt.plot([1, 2, 3])"
+    },
+    "metadata": {},
+    "id": "n7"
+   }
+  },
+  "n8": {
+   "id": "n8",
+   "parent": "n7",
+   "children": [
+    "n9"
+   ],
+   "message": {
+    "author": {
+     "role": "tool",
+     "name": "python"
+    },
+    "recipient": "all",
+    "content": {
+     "content_type": "execution_output",
+     "text": ""
+    },
+    "metadata": {
+     "aggregate_result": {
+      "status": "success",
+      "messages": [
+       {
+        "message_type": "image",
+        "image_url": "sediment://file_00000000CHART",
+        "width": 800,
+        "height": 600
+       }
+      ],
+      "jupyter_messages": [
+       {
+        "msg_type": "display_data",
+        "content": {
+         "data": {
+          "image/vnd.openai.fileservice.png": "sediment://file_00000000CHART"
+         }
+        }
+       }
+      ]
+     }
+    },
+    "id": "n8"
+   }
+  },
+  "n9": {
+   "id": "n9",
+   "parent": "n8",
+   "children": [],
+   "message": {
+    "author": {
+     "role": "assistant"
+    },
+    "recipient": "all",
+    "content": {
+     "content_type": "text",
+     "parts": [
+      "Her er grafen."
+     ]
+    },
+    "metadata": {},
+    "id": "n9"
+   }
+  }
+ }
+}
